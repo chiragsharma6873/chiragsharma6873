@@ -10,7 +10,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="YOUR_DARK_BANNER_URL">
   <source media="(prefers-color-scheme: light)" srcset="YOUR_LIGHT_BANNER_URL">
-  <img width="100%" alt="Chirag Sharma GitHub Banner" src="https://i.pinimg.com/1200x/da/8d/28/da8d287d2cf4941ed9f77b4c9e60225f.jpg">
+  <img width="100%" src="https://i.pinimg.com/1200x/da/8d/28/da8d287d2cf4941ed9f77b4c9e60225f.jpg" alt="">
 </picture>
 
 <br>
