@@ -75,7 +75,7 @@ I love transforming creative ideas into functional websites with clean code, smo
 
 <td width="35%" align="center" valign="middle">
 
-<img src="YOUR_PROFILE_GIF_URL" width="100%" alt="Developer Illustration">
+<img src="https://i.pinimg.com/736x/4a/fe/b3/4afeb300a880f5c9392e3b832cc4bacf.jpg" width="100%" alt="Developer Illustration">
 
 </td>
 </tr>
